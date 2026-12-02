@@ -1,0 +1,41 @@
+---
+okf_version: "0.2"
+type: Function
+title: new
+resource: redox/oxide-host/src/tuning/mod.rs
+tags:
+  - "lang:rust"
+  - "type:Function"
+  - "module:redox"
+  - "domain:oxide-host"
+  - "git:branch:master"
+  - "git:repo:oxide-motive"
+timestamp: "2026-07-25T15:09:37Z"
+concept_id: redox/oxide-host/src/tuning/mod/new
+language: rust
+---
+
+# new
+
+## Signature
+
+```rust
+impl AutoVeLearner<'a> { pub fn new(ve_table: &'a mut Table3D<16, 16>) -> Self }
+```
+
+## Type Parameters
+
+- `'a`
+
+## Visibility
+
+- `pub`
+
+## Source
+Lines 11–17 in `redox/oxide-host/src/tuning/mod.rs`
+
+## Relationships
+
+| Type | Target |
+|------|--------|
+| related | [tuning](/redox/oxide-host/src/tuning/mod.md) |

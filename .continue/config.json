@@ -1,0 +1,13 @@
+{
+  "experimental": {
+    "mcpServers": {
+      "okf-generator": {
+        "command": "okf",
+        "args": [
+          "mcp",
+          "/home/jrad/RustroverProjects/oxide-motive/okf_bundle"
+        ]
+      }
+    }
+  }
+}

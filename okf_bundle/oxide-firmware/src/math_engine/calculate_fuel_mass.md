@@ -1,0 +1,37 @@
+---
+okf_version: "0.2"
+type: Function
+title: calculate_fuel_mass
+resource: oxide-firmware/src/math_engine.rs
+tags:
+  - "lang:rust"
+  - "type:Function"
+  - "module:oxide-firmware"
+  - "domain:src"
+  - "git:branch:master"
+  - "git:repo:oxide-motive"
+timestamp: "2026-07-25T15:09:38Z"
+concept_id: oxide-firmware/src/math_engine/calculate_fuel_mass
+language: rust
+---
+
+# calculate_fuel_mass
+
+## Signature
+
+```rust
+impl MathEngine { pub fn calculate_fuel_mass(&self, rpm: u16, map: u16, iat: i16) -> f32 }
+```
+
+## Visibility
+
+- `pub`
+
+## Source
+Lines 34–45 in `oxide-firmware/src/math_engine.rs`
+
+## Relationships
+
+| Type | Target |
+|------|--------|
+| related | [math_engine](/oxide-firmware/src/math_engine.md) |

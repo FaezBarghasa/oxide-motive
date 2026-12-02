@@ -1,0 +1,41 @@
+---
+okf_version: "0.2"
+type: Module
+title: alif_m55
+resource: oxide-firmware/src/hal_impl/alif_m55.rs
+tags:
+  - "lang:rust"
+  - "type:Module"
+  - "module:oxide-firmware"
+  - "domain:src"
+  - "git:branch:master"
+  - "git:repo:oxide-motive"
+timestamp: "2026-07-25T15:09:39Z"
+concept_id: oxide-firmware/src/hal_impl/alif_m55
+language: rust
+---
+
+# alif_m55
+
+## Relationships
+
+| Type | Target |
+|------|--------|
+| related | [AlifEngineTimer](/oxide-firmware/src/hal_impl/alif_m55/AlifEngineTimer.md) |
+| related | [counter_us](/oxide-firmware/src/hal_impl/alif_m55/counter_us.md) |
+| related | [set_compare_us](/oxide-firmware/src/hal_impl/alif_m55/set_compare_us.md) |
+| related | [enable_compare_interrupt](/oxide-firmware/src/hal_impl/alif_m55/enable_compare_interrupt.md) |
+| related | [clear_interrupt](/oxide-firmware/src/hal_impl/alif_m55/clear_interrupt.md) |
+| related | [ticks_per_us](/oxide-firmware/src/hal_impl/alif_m55/ticks_per_us.md) |
+| related | [counter_us](/oxide-firmware/src/hal_impl/alif_m55/counter_us.md) |
+| related | [set_compare_us](/oxide-firmware/src/hal_impl/alif_m55/set_compare_us.md) |
+| related | [enable_compare_interrupt](/oxide-firmware/src/hal_impl/alif_m55/enable_compare_interrupt.md) |
+| related | [clear_interrupt](/oxide-firmware/src/hal_impl/alif_m55/clear_interrupt.md) |
+| related | [ticks_per_us](/oxide-firmware/src/hal_impl/alif_m55/ticks_per_us.md) |
+| related | [AlifPeakAndHoldPwm](/oxide-firmware/src/hal_impl/alif_m55/AlifPeakAndHoldPwm.md) |
+| related | [max_duty_cycle](/oxide-firmware/src/hal_impl/alif_m55/max_duty_cycle.md) |
+| related | [set_duty_cycle](/oxide-firmware/src/hal_impl/alif_m55/set_duty_cycle.md) |
+| related | [max_duty_cycle](/oxide-firmware/src/hal_impl/alif_m55/max_duty_cycle.md) |
+| related | [set_duty_cycle](/oxide-firmware/src/hal_impl/alif_m55/set_duty_cycle.md) |
+| related | [configure_peak_hold](/oxide-firmware/src/hal_impl/alif_m55/configure_peak_hold.md) |
+| related | [configure_peak_hold](/oxide-firmware/src/hal_impl/alif_m55/configure_peak_hold.md) |

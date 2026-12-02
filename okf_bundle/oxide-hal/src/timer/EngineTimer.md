@@ -1,0 +1,37 @@
+---
+okf_version: "0.2"
+type: Class
+title: EngineTimer
+resource: oxide-hal/src/timer.rs
+tags:
+  - "lang:rust"
+  - "type:Class"
+  - "module:oxide-hal"
+  - "domain:src"
+  - "git:branch:master"
+  - "git:repo:oxide-motive"
+timestamp: "2026-07-25T15:09:56Z"
+concept_id: oxide-hal/src/timer/EngineTimer
+language: rust
+---
+
+# EngineTimer
+
+## Signature
+
+```rust
+pub trait EngineTimer
+```
+
+## Visibility
+
+- `pub`
+
+## Source
+Lines 2–9 in `oxide-hal/src/timer.rs`
+
+## Relationships
+
+| Type | Target |
+|------|--------|
+| related | [timer](/oxide-hal/src/timer.md) |

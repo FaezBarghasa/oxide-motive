@@ -1,0 +1,33 @@
+---
+okf_version: "0.2"
+type: Function
+title: capture_rising_edge
+resource: oxide-hal/src/stm32g4.rs
+tags:
+  - "lang:rust"
+  - "type:Function"
+  - "module:oxide-hal"
+  - "domain:src"
+  - "git:branch:master"
+  - "git:repo:oxide-motive"
+timestamp: "2026-07-25T15:09:56Z"
+concept_id: oxide-hal/src/stm32g4/capture_rising_edge_1
+language: rust
+---
+
+# capture_rising_edge
+
+## Signature
+
+```rust
+fn capture_rising_edge(&mut self) -> Result<u32, Self::Error>
+```
+
+## Source
+Lines 131–135 in `oxide-hal/src/stm32g4.rs`
+
+## Relationships
+
+| Type | Target |
+|------|--------|
+| related | [stm32g4](/oxide-hal/src/stm32g4.md) |

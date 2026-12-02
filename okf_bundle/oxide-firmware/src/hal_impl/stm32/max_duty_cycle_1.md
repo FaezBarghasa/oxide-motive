@@ -1,0 +1,33 @@
+---
+okf_version: "0.2"
+type: Function
+title: max_duty_cycle
+resource: oxide-firmware/src/hal_impl/stm32.rs
+tags:
+  - "lang:rust"
+  - "type:Function"
+  - "module:oxide-firmware"
+  - "domain:src"
+  - "git:branch:master"
+  - "git:repo:oxide-motive"
+timestamp: "2026-07-25T15:09:39Z"
+concept_id: oxide-firmware/src/hal_impl/stm32/max_duty_cycle_1
+language: rust
+---
+
+# max_duty_cycle
+
+## Signature
+
+```rust
+fn max_duty_cycle(&self) -> u16
+```
+
+## Source
+Lines 70–70 in `oxide-firmware/src/hal_impl/stm32.rs`
+
+## Relationships
+
+| Type | Target |
+|------|--------|
+| related | [stm32](/oxide-firmware/src/hal_impl/stm32.md) |
